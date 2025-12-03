@@ -146,13 +146,12 @@ When you run the 10-trial simulation, expect:
 
 ---
 
-## 🎯 Next Steps (ZERO_1 Project)
+## 🎯 Next Steps
 
 The next phase focuses on cross-session robustness:
 - Multi-session dataset (5 sessions per subject)
 - Domain adaptation techniques
 - Goal: Practical full-dive VR applications
-- See `ZERO_1/README.md` for details
 
 ---
 

@@ -103,7 +103,7 @@ Brain_Deep/
 │   └── train.py                   # Training script
 ├── model_custom_subj1_fold0.pth   # Trained EEGNet model
 ├── results_custom_subj1.json      # Training results and metrics
-└── ZERO_1/                        # Next-generation project (cross-session)
+└── results_transfer_subj1.json    # Transfer learning results
 ```
 
 ---
@@ -154,11 +154,10 @@ Brain_Deep/
 
 - **CODE_EXPLANATION.md**: Line-by-line code walkthrough
 - **DATA_EXPLANATION.md**: Beginner-friendly explanation of EEG and motor imagery
-- **ZERO_1/**: Next project focusing on cross-session robustness
 
 ---
 
-## 🎯 Future Work (ZERO_1 Project)
+## 🎯 Future Work
 
 The next phase focuses on **cross-session robustness** - making BCIs work consistently across days/weeks:
 - Multi-session dataset (5 sessions per subject)
