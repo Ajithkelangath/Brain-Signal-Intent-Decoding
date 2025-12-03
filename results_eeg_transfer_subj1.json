@@ -1,0 +1,98 @@
+{
+  "model_type": "eeg_transfer_learning",
+  "subject_id": 1,
+  "pretrain_subjects": "subjects_2-9",
+  "timestamp": "2025-11-26 22:08:02",
+  "training_time_seconds": 754.0375390052795,
+  "training_time_formatted": "12m 34s",
+  "average_accuracy": 0.715232383808096,
+  "std_accuracy": 0.03069498301794666,
+  "fold_accuracies": [
+    0.7413793103448276,
+    0.6782608695652174,
+    0.7304347826086957,
+    0.6782608695652174,
+    0.7478260869565218
+  ],
+  "fold_results": [
+    {
+      "fold": 1,
+      "accuracy": 0.7413793103448276,
+      "epochs_trained": 18
+    },
+    {
+      "fold": 2,
+      "accuracy": 0.6782608695652174,
+      "epochs_trained": 10
+    },
+    {
+      "fold": 3,
+      "accuracy": 0.7304347826086957,
+      "epochs_trained": 5
+    },
+    {
+      "fold": 4,
+      "accuracy": 0.6782608695652174,
+      "epochs_trained": 5
+    },
+    {
+      "fold": 5,
+      "accuracy": 0.7478260869565218,
+      "epochs_trained": 1
+    }
+  ],
+  "confusion_matrix": [
+    [
+      72,
+      11,
+      12,
+      49
+    ],
+    [
+      1,
+      116,
+      23,
+      4
+    ],
+    [
+      0,
+      15,
+      129,
+      0
+    ],
+    [
+      37,
+      10,
+      2,
+      95
+    ]
+  ],
+  "classification_report": {
+    "feet": {
+      "precision": 0.6545454545454545,
+      "recall": 0.5,
+      "f1-score": 0.5669291338582677
+    },
+    "left_hand": {
+      "precision": 0.7631578947368421,
+      "recall": 0.8055555555555556,
+      "f1-score": 0.7837837837837838
+    },
+    "right_hand": {
+      "precision": 0.7771084337349398,
+      "recall": 0.8958333333333334,
+      "f1-score": 0.832258064516129
+    },
+    "tongue": {
+      "precision": 0.6418918918918919,
+      "recall": 0.6597222222222222,
+      "f1-score": 0.6506849315068494
+    }
+  },
+  "class_names": [
+    "feet",
+    "left_hand",
+    "right_hand",
+    "tongue"
+  ]
+}

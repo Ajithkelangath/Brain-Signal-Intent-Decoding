@@ -1,0 +1,13 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+mne
+moabb
+torch
+torchvision
+torchaudio
+streamlit
+scikit-learn
+pywavelets
